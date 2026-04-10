@@ -37,10 +37,11 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="flex flex-col flex-1 items-center bg-zinc-50 font-sans dark:bg-black">
+    <div className="flex flex-col flex-1 items-center font-sans">
+      <h1 className="text-center text-4xl mb-4">Shop</h1>
       <div className="grid grid-cols-2 md:grid-cols-4 max-w-full w-190">
         {productList.map((product: ProductItemDto) => (
-          <ProductCard product={product} />
+          <ProductCard key={product.id} product={product} />
         ))}
       </div>
     </div>

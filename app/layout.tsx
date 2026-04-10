@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { ToastContainer } from 'react-toastify';
+import Header from "./components/header";
 import 'react-toastify/dist/ReactToastify.css';
 import "./globals.css";
 
@@ -26,10 +27,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <head>
-
-      </head>
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col items-center">
+        <Header/>
         {children}
         <ToastContainer
           position="bottom-center"
